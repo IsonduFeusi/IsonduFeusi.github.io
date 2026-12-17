@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";import{t}from"./explore-teMeTlQO.js";import{o as n}from"./index-DsTEk-g9.js";var r=e();function i(){let{zone:e}=n.useSearch();return(0,r.jsx)(t,{initialZone:e??``})}export{i as component};
