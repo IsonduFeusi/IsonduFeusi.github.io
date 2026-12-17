@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";var t=e(),n=()=>(0,t.jsx)(`main`,{className:`container page-section`,children:`Perfil no encontrado.`});export{n as notFoundComponent};

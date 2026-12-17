@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";import{t}from"./info-DrfnHj-E.js";var n=e(),r=()=>(0,n.jsx)(t,{eyebrow:`ESTAMOS CERCA`,title:`Contacto`,intro:`¿Tienes una duda o un problema con un anuncio? Usa Reportar anuncio en el producto y lo revisaremos.`,children:(0,n.jsx)(`p`,{children:`Pronto habilitaremos un canal de soporte directo.`})});export{r as component};

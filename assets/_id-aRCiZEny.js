@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";var t=e(),n=()=>(0,t.jsx)(`main`,{className:`container page-section`,children:(0,t.jsx)(`h1`,{className:`page-title`,children:`No pudimos cargar el producto`})});export{n as errorComponent};

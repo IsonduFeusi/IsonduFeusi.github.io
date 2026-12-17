@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";var t=e();function n({eyebrow:e,title:n,intro:r,children:i}){return(0,t.jsxs)(`main`,{className:`container page-section info-page`,children:[(0,t.jsx)(`span`,{className:`section-eyebrow`,children:e}),(0,t.jsx)(`h1`,{className:`page-title`,children:n}),(0,t.jsx)(`p`,{className:`page-subtitle`,children:r}),i]})}export{n as t};
